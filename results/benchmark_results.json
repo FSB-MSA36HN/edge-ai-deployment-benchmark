@@ -1,0 +1,488 @@
+{
+  "meta": {
+    "timestamp": "2026-06-24T07:28:25.279735+00:00",
+    "measurement_tag": "MEASURED-HOST",
+    "issue": "THA-1162",
+    "hardware_target": "Arduino Nano 33 BLE Sense (design target)",
+    "dataset_path": "data/synthetic_imu_gesture.json",
+    "json_path": "results/benchmark_results.json",
+    "classes": [
+      "LEFT",
+      "RIGHT",
+      "UP",
+      "DOWN",
+      "IDLE",
+      "SHAKE",
+      "CIRCLE",
+      "DOUBLE_SHAKE"
+    ],
+    "note": "Accuracy/latency MEASURED-HOST; RAM/flash MCU values ESTIMATED until board harness runs."
+  },
+  "protocol": {
+    "seeds": 10,
+    "seed_list": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "cv_folds": 5,
+    "total_runs_per_approach": 50,
+    "windows_per_class": 80
+  },
+  "statistics": {
+    "A": {
+      "accuracy_mean": 0.81140625,
+      "accuracy_std": 0.014342694677953651,
+      "f1_mean": 0.7776365695363403,
+      "f1_std": 0.011842378395962147
+    },
+    "B": {
+      "accuracy_mean": 0.99921875,
+      "accuracy_std": 0.0017469281074217109,
+      "f1_mean": 0.9992197247197248,
+      "f1_std": 0.001742676439618537
+    },
+    "C": {
+      "accuracy_mean": 0.98609375,
+      "accuracy_std": 0.0127934309315367,
+      "f1_mean": 0.9860669269305152,
+      "f1_std": 0.01285294380156903
+    },
+    "D": {
+      "accuracy_mean": 0.980234375,
+      "accuracy_std": 0.013359375,
+      "f1_mean": 0.980175999088693,
+      "f1_std": 0.01339200376103709
+    }
+  },
+  "approaches": {
+    "A": {
+      "accuracy": 0.8359375,
+      "f1_macro": 0.7793384319153909,
+      "confusion": [
+        [
+          36,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          29,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          38,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          26,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          5,
+          29,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          6,
+          19,
+          0,
+          0
+        ]
+      ],
+      "inference_latency_ms_p50": 0.060916063375771046,
+      "inference_latency_ms_p95": 0.08800049545243382,
+      "ram_peak_kb": 5.0,
+      "flash_kb": 14.0,
+      "bandwidth_bytes_per_window": 0.0
+    },
+    "B": {
+      "accuracy": 0.99609375,
+      "f1_macro": 0.9962841530054645,
+      "confusion": [
+        [
+          37,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          29,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          38,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          26
+        ]
+      ],
+      "inference_latency_ms_p50": 0.3378959954716265,
+      "inference_latency_ms_p95": 0.6711147143505514,
+      "e2e_latency_ms_p50": 12.337895995471627,
+      "e2e_latency_ms_p95": 12.671114714350551,
+      "ram_peak_kb": 8.0,
+      "flash_kb": 0.0,
+      "bandwidth_bytes_per_window": 2404.0,
+      "model_size_kb": 18.75
+    },
+    "C": {
+      "accuracy": 0.96875,
+      "f1_macro": 0.9692733442256001,
+      "confusion": [
+        [
+          33,
+          0,
+          0,
+          0,
+          4,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          26,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          38,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          26
+        ]
+      ],
+      "inference_latency_ms_p50": 0.0016249250620603561,
+      "inference_latency_ms_p95": 0.002052285708487034,
+      "ram_peak_kb": 34.0,
+      "flash_kb": 6.7734375,
+      "bandwidth_bytes_per_window": 0.0,
+      "model_path": "artifacts/gesture_int8.tflite",
+      "arena_size_kb": 28.0
+    },
+    "D": {
+      "accuracy": 0.9609375,
+      "f1_macro": 0.9596484084415121,
+      "confusion": [
+        [
+          31,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          26,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          31,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          38,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          26
+        ]
+      ],
+      "inference_latency_ms_p50": 0.0015830155462026596,
+      "inference_latency_ms_p95": 0.0017079582903534174,
+      "ram_peak_kb": 42.0,
+      "flash_kb": 6.7734375,
+      "bandwidth_bytes_per_window": 0.0,
+      "comm_kb_per_round": 16.359375,
+      "rounds": [
+        {
+          "round_num": 1,
+          "train_loss": 1.801168978214264,
+          "test_accuracy": 0.50390625,
+          "comm_kb": 16.359375
+        },
+        {
+          "round_num": 2,
+          "train_loss": 1.4391208291053772,
+          "test_accuracy": 0.81640625,
+          "comm_kb": 16.359375
+        },
+        {
+          "round_num": 3,
+          "train_loss": 1.0223812758922577,
+          "test_accuracy": 0.83984375,
+          "comm_kb": 16.359375
+        },
+        {
+          "round_num": 4,
+          "train_loss": 0.7327035963535309,
+          "test_accuracy": 0.98046875,
+          "comm_kb": 16.359375
+        },
+        {
+          "round_num": 5,
+          "train_loss": 0.5601962506771088,
+          "test_accuracy": 0.98828125,
+          "comm_kb": 16.359375
+        },
+        {
+          "round_num": 6,
+          "train_loss": 0.4379049986600876,
+          "test_accuracy": 0.9921875,
+          "comm_kb": 16.359375
+        },
+        {
+          "round_num": 7,
+          "train_loss": 0.3833337277173996,
+          "test_accuracy": 0.9921875,
+          "comm_kb": 16.359375
+        },
+        {
+          "round_num": 8,
+          "train_loss": 0.3123229593038559,
+          "test_accuracy": 0.984375,
+          "comm_kb": 16.359375
+        }
+      ],
+      "fl_rounds": 8
+    }
+  }
+}

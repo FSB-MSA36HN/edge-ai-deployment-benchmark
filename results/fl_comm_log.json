@@ -1,0 +1,37 @@
+[
+  {
+    "round_num": 1,
+    "clients": 2,
+    "comm_kb_upload": 36.0,
+    "comm_kb_download": 18.0,
+    "comm_kb_total": 54.0
+  },
+  {
+    "round_num": 2,
+    "clients": 2,
+    "comm_kb_upload": 36.0,
+    "comm_kb_download": 18.0,
+    "comm_kb_total": 54.0
+  },
+  {
+    "round_num": 3,
+    "clients": 2,
+    "comm_kb_upload": 36.0,
+    "comm_kb_download": 18.0,
+    "comm_kb_total": 54.0
+  },
+  {
+    "round_num": 4,
+    "clients": 2,
+    "comm_kb_upload": 36.0,
+    "comm_kb_download": 18.0,
+    "comm_kb_total": 54.0
+  },
+  {
+    "round_num": 5,
+    "clients": 2,
+    "comm_kb_upload": 36.0,
+    "comm_kb_download": 18.0,
+    "comm_kb_total": 54.0
+  }
+]

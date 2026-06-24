@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Convenience entrypoint — delegates to scripts/run_benchmark.py."""
+
+from __future__ import annotations
+
+import runpy
+from pathlib import Path
+
+if __name__ == "__main__":
+    runpy.run_path(str(Path(__file__).resolve().parent / "scripts" / "run_benchmark.py"), run_name="__main__")
